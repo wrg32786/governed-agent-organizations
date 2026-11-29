@@ -114,7 +114,7 @@ The repo records non-author technical, citation and license, and privacy and edi
 Use GitHub's "Cite this repository" button (it reads [`CITATION.cff`](CITATION.cff)), or:
 
 ```text
-Will G. (2026). Governed Agent Organizations: Persistent identity, context continuity,
+Gwyn, W. (2026). Governed Agent Organizations: Persistent identity, context continuity,
 human authority, and evidence-bounded improvement (Paper v1.1.1).
 https://github.com/wrg32786/governed-agent-organizations/releases/tag/paper-v1.1.1
 ```
@@ -123,7 +123,7 @@ Cite the tag, not `main`, so the edition you read stays the edition you cite.
 
 ## Related repos
 
-Same author, [The AIgent](https://theaigent.xyz):
+Same author, [The AIgent](https://theaigent.co):
 
 - [`aigent-os`](https://github.com/wrg32786/aigent-os) - the reference implementation for this paper's context-continuity section. Claude Code harness that writes a capsule, runs /clear, and resumes in a fresh session.
 - [`operator-kit`](https://github.com/wrg32786/operator-kit) - a five-agent team for Claude Code.

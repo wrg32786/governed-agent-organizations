@@ -1,6 +1,4 @@
-# Author is given exactly as it appears in LICENSE and on the GitHub profile.
-# Will: switch to a person entry (given-names / family-names / orcid) if you want
-# a full-name citation, and add `doi:` here once a Zenodo DOI exists.
+# Add `doi:` here once a Zenodo DOI exists, and `orcid:` if Will gets one.
 cff-version: 1.2.0
 message: "If you use or discuss this work, please cite the paper edition you read, by tag."
 title: "Governed Agent Organizations: Persistent identity, context continuity, human authority, and evidence-bounded improvement"
@@ -8,7 +6,8 @@ type: dataset
 version: "1.1.1"
 date-released: "2026-08-19"
 authors:
-  - name: "Will G"
+  - given-names: "Will"
+    family-names: "Gwyn"
 repository-code: "https://github.com/wrg32786/governed-agent-organizations"
 url: "https://github.com/wrg32786/governed-agent-organizations/releases/tag/paper-v1.1.1"
 commit: "8d68426239473164c64cbe23e91843cad623f292"
@@ -40,7 +39,8 @@ references:
   - type: software
     title: "aigent-os"
     authors:
-      - name: "Will G"
+      - given-names: "Will"
+        family-names: "Gwyn"
     repository-code: "https://github.com/wrg32786/aigent-os"
     commit: "81dd47d3215df0aedb73a378601be431defc7d2f"
     notes: "Reference implementation of managed context refresh, at the commit pinned in the paper."
@@ -48,7 +48,8 @@ preferred-citation:
   type: report
   title: "Governed Agent Organizations: Persistent identity, context continuity, human authority, and evidence-bounded improvement"
   authors:
-    - name: "Will G"
+    - given-names: "Will"
+      family-names: "Gwyn"
   year: 2026
   month: 8
   version: "Paper v1.1.1"
