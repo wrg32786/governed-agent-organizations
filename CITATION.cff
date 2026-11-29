@@ -1,0 +1,56 @@
+# Add `doi:` here once a Zenodo DOI exists, and `orcid:` if Will gets one.
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite the paper edition you read, by tag."
+title: "Governed Agent Organizations: Persistent identity, context continuity, human authority, and evidence-bounded improvement"
+type: dataset
+version: "1.1.1"
+date-released: "2026-08-19"
+authors:
+  - given-names: "Will"
+    family-names: "Gwyn"
+repository-code: "https://github.com/wrg32786/governed-agent-organizations"
+url: "https://github.com/wrg32786/governed-agent-organizations/releases/tag/paper-v1.1.1"
+commit: "8d68426239473164c64cbe23e91843cad623f292"
+license: MIT
+abstract: >-
+  This paper proposes a governed architecture for persistent AI agent
+  organizations. Its contribution is not a single new memory algorithm, context
+  method, orchestration framework, authorization mechanism, runtime policy
+  engine, or optimization technique. It is a system of non-substitutable layers
+  and explicit transitions joining persistent identity, active working context,
+  inspectable institutional memory, human authority, evidence-bounded
+  improvement, organizational coordination, domain engines, and outcome
+  discipline. The architecture is presented as six falsifiable hypotheses rather
+  than a universal novelty claim. One bounded release population observed 11 of
+  11 Auto-Refresh transport transactions on one Windows reference seat. This
+  does not establish 20-cycle bookkeeping, fleet reliability, universal platform
+  behavior, implemented organizational products, or business outcomes.
+keywords:
+  - AI agents
+  - agent governance
+  - multi-agent systems
+  - persistent agent identity
+  - context continuity
+  - institutional memory
+  - human-in-the-loop
+  - long-running agents
+  - evidence-bounded improvement
+references:
+  - type: software
+    title: "aigent-os"
+    authors:
+      - given-names: "Will"
+        family-names: "Gwyn"
+    repository-code: "https://github.com/wrg32786/aigent-os"
+    commit: "81dd47d3215df0aedb73a378601be431defc7d2f"
+    notes: "Reference implementation of managed context refresh, at the commit pinned in the paper."
+preferred-citation:
+  type: report
+  title: "Governed Agent Organizations: Persistent identity, context continuity, human authority, and evidence-bounded improvement"
+  authors:
+    - given-names: "Will"
+      family-names: "Gwyn"
+  year: 2026
+  month: 8
+  version: "1.1.1"
+  url: "https://github.com/wrg32786/governed-agent-organizations/releases/tag/paper-v1.1.1"
