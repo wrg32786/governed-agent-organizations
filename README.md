@@ -79,11 +79,13 @@ The public [`aigent-os`](https://github.com/wrg32786/aigent-os) repository ships
 
 The private research laboratory is not part of this export.
 
+Same author: [The AIgent](https://theaigent.co).
+
 ## FAQ
 
 ### What is a governed agent organization?
 
-In this paper, it is a group of persistent AI agents where identity, the model an agent currently runs on, authority, working context, institutional memory, evidence, and outcomes are kept as separate layers. Moving between layers takes an explicit transition that can fail and be reviewed. Humans stay authoritative for consequential decisions, and those decisions are stored as durable records, not left in chat.
+In this paper, it is a group of persistent AI agents whose identity, authority, context, memory, evidence, and outcomes are kept as separate layers (see [Core hypotheses](#core-hypotheses)). Humans stay authoritative for consequential decisions, and those decisions are stored as durable records, not left in chat.
 
 ### Is this a framework I can install?
 
@@ -107,7 +109,7 @@ They are prior work, and the paper says so. Agent identity management, delegated
 
 ### Has the paper been reviewed?
 
-The repo records non-author technical, citation and license, and privacy and editorial reviews, plus a third-party related-work audit, in [`reviews/`](reviews/). Those are the reviews described in [`RELEASE-GATE.md`](RELEASE-GATE.md). They are not journal or conference peer review.
+The repo records non-author technical and citation/license reviews, a privacy and editorial review, plus a third-party related-work audit, in [`reviews/`](reviews/). Those are the reviews described in [`RELEASE-GATE.md`](RELEASE-GATE.md). They are not journal or conference peer review.
 
 ### How do I cite this paper?
 
@@ -120,15 +122,3 @@ https://github.com/wrg32786/governed-agent-organizations/releases/tag/paper-v1.1
 ```
 
 Cite the tag, not `main`, so the edition you read stays the edition you cite.
-
-## Related repos
-
-Same author, [The AIgent](https://theaigent.co):
-
-- [`aigent-os`](https://github.com/wrg32786/aigent-os) - the reference implementation for this paper's context-continuity section. Claude Code harness that writes a capsule, runs /clear, and resumes in a fresh session.
-- [`operator-kit`](https://github.com/wrg32786/operator-kit) - a five-agent team for Claude Code.
-- [`aigent-design-system`](https://github.com/wrg32786/aigent-design-system) - design skill for Claude Code, Cursor, and Codex that checks its output in a real browser.
-- [`aigent-talking-head`](https://github.com/wrg32786/aigent-talking-head) - open-source talking-head video editor driven by coding agents.
-- [`aeo-seo-geo-marketing`](https://github.com/wrg32786/aeo-seo-geo-marketing) - SEO, AEO, and GEO skill for Claude Code and Codex.
-
-Only `aigent-os` is evidence for anything in this paper. The others are listed for context.
